@@ -1,4 +1,4 @@
-![a ](wiki/GrazingLimitLine-screenshot.png)
+![スクリーンショット](wiki/GrazingLimitLine-screenshot.png)
 
 ### このソフトについて
 
