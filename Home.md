@@ -1,4 +1,4 @@
-![スクリーンショット](wiki/GrazingLimitLine-screenshot.png)
+![スクリーンショット](https://raw.githubusercontent.com/toruwest/GrazingLimitLine/master/GrazingLimitLine-screenshot.png)
 
 ### このソフトについて
 
