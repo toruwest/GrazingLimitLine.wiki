@@ -1,1 +1,0 @@
-![](wiki/GrazingLimitLine-screenshot.png)
